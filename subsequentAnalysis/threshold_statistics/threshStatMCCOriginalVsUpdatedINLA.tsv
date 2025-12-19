@@ -1,0 +1,11 @@
+Metrics	Observed	No sparrow	Sparrow	No sparrow	Sparrow
+	No sparrow	71.0%	7.3%	27.8%	50.6%
+	Sparrow	18.2%	3.5%	3.6%	18.1%
+Discrimination threshold			0.74		0.28
+False positive rate (FPR)			9.3%		64.6%
+True positive rate (TPR)			16.0%		83.4%
+Positive likelihood ratio (PLR=TPR/FPR)			1.71		1.29
+Matthews correlation coefficient (MCC)			0.09		0.17
+Overall Brier score (lower is better)			0.31		0.18
+Discrimination decomposition (higher is better)			0.05		0.05
+Miscalibration decomposition (lower is better)			0.22		0.10
